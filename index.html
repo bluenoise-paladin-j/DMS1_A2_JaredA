@@ -1,0 +1,98 @@
+<html>
+<head>
+     
+     <title>DMS1_Assignment2_JaredAmuso</title>
+
+<!-- Stlying and Scripts -->
+     <style>
+          body {
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               background: #4ED6EDcc;
+          }
+
+          .grid {
+               display: grid;
+               grid-template-columns: repeat(3, 100px);
+               grid-gap: 30px;
+          }
+
+          .grid img {
+               width: 100px;
+               height: 100px;
+               cursor: pointer;
+          }
+     </style>
+
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.0/buzz.min.js"></script>
+
+</head>
+
+<!-- Page content -->
+<body>
+
+     <div class="grid">
+          <img id="icn1" src="img/icon_1.png" 
+               onmousedown="this.src='img/icon_1_alt.png'" 
+               onmouseup="this.src='img/icon_1.png'">
+         
+          <img id="icn2" src="img/icon_2.png" 
+               onmousedown="this.src='img/icon_2_alt.png'" 
+               onmouseup="this.src='img/icon_2.png'">
+         
+          <img id="icn3" src="img/icon_3.png" 
+               onmousedown="this.src='img/icon_3_alt.png'" 
+               onmouseup="this.src='img/icon_3.png'">
+         
+          <img id="icn4" src="img/icon_4.png" 
+               onmousedown="this.src='img/icon_4_alt.png'" 
+               onmouseup="this.src='img/icon_4.png'">
+         
+          <img id="icn5" src="img/icon_5.png" 
+               onmousedown="this.src='img/icon_5_alt.png'" 
+               onmouseup="this.src='img/icon_5.png'">
+         
+          <img id="icn6" src="img/icon_6.png" 
+               onmousedown="this.src='img/icon_6_alt.png'" 
+               onmouseup="this.src='img/icon_6.png'">
+         
+          <img id="icn7" src="img/icon_7.png" 
+               onmousedown="this.src='img/icon_7_alt.png'" 
+               onmouseup="this.src='img/icon_7.png'">
+         
+          <img id="icn8" src="img/icon_8.png" 
+               onmousedown="this.src='img/icon_8_alt.png'" 
+               onmouseup="this.src='img/icon_8.png'">
+         
+          <img id="icn9" src="img/icon_9.png" 
+               onmousedown="this.src='img/icon_9_alt.png'" 
+               onmouseup="this.src='img/icon_9.png'">
+  </div>
+
+          <script>
+               var sound1 = new buzz.sound("sound/scan.mp3");
+               var sound2 = new buzz.sound("sound/facts.mp3");
+               var sound3 = new buzz.sound("sound/climate.mp3");
+               var sound4 = new buzz.sound("sound/cultural.mp3");
+               var sound5 = new buzz.sound("sound/map.mp3");
+               var sound6 = new buzz.sound("sound/stories.mp3");
+               var sound7 = new buzz.sound("sound/favourite.mp3");
+               var sound8 = new buzz.sound("sound/settings.mp3");
+               var sound9 = new buzz.sound("sound/share.mp3");
+     
+               window.onload = function() {
+                    document.getElementById('icn1').addEventListener('click', function () {sound1.play(); });  
+                    document.getElementById('icn2').addEventListener('click', function () {sound2.play(); });
+                    document.getElementById('icn3').addEventListener('click', function () {sound3.play(); });
+                    document.getElementById('icn4').addEventListener('click', function () {sound4.play(); });
+                    document.getElementById('icn5').addEventListener('click', function () {sound5.play(); }); 
+                    document.getElementById('icn6').addEventListener('click', function () {sound6.play(); }); 
+                    document.getElementById('icn7').addEventListener('click', function () {sound7.play(); }); 
+                    document.getElementById('icn8').addEventListener('click', function () {sound8.play(); }); 
+                    document.getElementById('icn9').addEventListener('click', function () {sound9.play(); });
+            }  
+        </script> 
+
+</body>
+</html>
